@@ -26,7 +26,7 @@
         <commons-io.version>2.22.0</commons-io.version>
         <commons-lang3.version>3.14.0</commons-lang3.version>
         <redisson.version>4.9.0</redisson.version>
-        <objenesis.version>3.6</objenesis.version>
+        <objenesis.version>3.7</objenesis.version>
 
         <!--plugin versions-->
         <buildnumber-maven-plugin.version>3.4.1</buildnumber-maven-plugin.version>
